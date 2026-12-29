@@ -62,7 +62,7 @@
   [:div.footer-card {:id "newsletter"}
    [:span.footer-card__title "Newsletter"]
    [:p "Get new meetups and events in your inbox. No spam."]
-   (notice "subscribed" :success "Almost there! Check your inbox to confirm your subscription.")
+   (notice "subscribed" :success "Thanks for subscribing!")
    [:form.newsletter {:method "post" :action action}
     (hidden-fields fields)
     (honeypot-field honeypot)

@@ -18,4 +18,4 @@
  ;; the b_... input in the embed code: a text field people never see.
  :newsletter-form      {:action   "https://clojure.us6.list-manage.com/subscribe/post?u=a3c6d6b305dc66a930e325c13&id=ac73ea2f88&f_id=00427ce2f0"
                         :honeypot "b_a3c6d6b305dc66a930e325c13_ac73ea2f88"
-                        :fields   {}}}
+                        :fields   {"tags" "285320"}}}
